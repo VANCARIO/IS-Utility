@@ -22,7 +22,21 @@ Both apps have a **RU / EN** interface language selector in Settings
 **Source only in Git:** ready-to-run EXE files are attached to
 [GitHub Releases](../../releases) — no binaries are committed to the repository.
 
-Screenshots are placeholders for now — see [`docs/screenshots/`](docs/screenshots).
+### Screenshots
+
+The screenshots show the English UI; the language is switched in Settings.
+
+**Ivan Susanin (IS)**
+
+| Panel with banner | Compact panel | Settings |
+|---|---|---|
+| <a href="docs/screenshots/is-panel.png"><img src="docs/screenshots/is-panel.png" width="380" alt="Ivan Susanin (IS) panel with banner"></a> | <a href="docs/screenshots/is-compact.png"><img src="docs/screenshots/is-compact.png" width="64" alt="Ivan Susanin (IS) compact panel"></a> | <a href="docs/screenshots/is-settings.png"><img src="docs/screenshots/is-settings.png" width="380" alt="Ivan Susanin (IS) settings"></a> |
+
+**Ivan Susanin (ISHz)**
+
+| Panel with banner | Compact panel | Settings |
+|---|---|---|
+| <a href="docs/screenshots/ishz-panel.png"><img src="docs/screenshots/ishz-panel.png" width="380" alt="Ivan Susanin (ISHz) panel with banner"></a> | <a href="docs/screenshots/ishz-compact.png"><img src="docs/screenshots/ishz-compact.png" width="64" alt="Ivan Susanin (ISHz) compact panel"></a> | <a href="docs/screenshots/ishz-settings.png"><img src="docs/screenshots/ishz-settings.png" width="380" alt="Ivan Susanin (ISHz) settings"></a> |
 
 ### Build
 
@@ -77,12 +91,19 @@ improved by DeepSeek 1214.
 
 ### Скриншоты
 
-Пока здесь заглушки — настоящие скриншоты добавим в `docs/screenshots/`:
+На скриншотах интерфейс на английском — язык переключается в настройках.
 
-| Ivan Susanin (IS) | Ivan Susanin (ISHz) |
-|---|---|
-| ![Панель IS — заглушка](docs/screenshots/is-panel.svg) | ![Панель ISHz — заглушка](docs/screenshots/ishz-panel.svg) |
-| ![Настройки IS — заглушка](docs/screenshots/is-settings.svg) | ![Настройки ISHz — заглушка](docs/screenshots/ishz-settings.svg) |
+**Ivan Susanin (IS)**
+
+| Панель с описанием | Компактная панель | Настройки |
+|---|---|---|
+| <a href="docs/screenshots/is-panel.png"><img src="docs/screenshots/is-panel.png" width="380" alt="Ivan Susanin (IS) — панель с описанием"></a> | <a href="docs/screenshots/is-compact.png"><img src="docs/screenshots/is-compact.png" width="64" alt="Ivan Susanin (IS) — компактная панель"></a> | <a href="docs/screenshots/is-settings.png"><img src="docs/screenshots/is-settings.png" width="380" alt="Ivan Susanin (IS) — настройки"></a> |
+
+**Ivan Susanin (ISHz)**
+
+| Панель с описанием | Компактная панель | Настройки |
+|---|---|---|
+| <a href="docs/screenshots/ishz-panel.png"><img src="docs/screenshots/ishz-panel.png" width="380" alt="Ivan Susanin (ISHz) — панель с описанием"></a> | <a href="docs/screenshots/ishz-compact.png"><img src="docs/screenshots/ishz-compact.png" width="64" alt="Ivan Susanin (ISHz) — компактная панель"></a> | <a href="docs/screenshots/ishz-settings.png"><img src="docs/screenshots/ishz-settings.png" width="380" alt="Ivan Susanin (ISHz) — настройки"></a> |
 
 ### Скачать
 
@@ -131,7 +152,7 @@ IS-Utility/
 │  ├─ app.rc            ресурс иконки
 │  ├─ build.bat         сборка MSVC
 │  └─ README.md         подробная документация ISHz
-├─ docs/screenshots/    заглушки под скриншоты
+├─ docs/screenshots/    скриншоты интерфейса (PNG)
 ├─ .gitignore
 ├─ LICENSE              MIT, © 2026 VANCARIO
 └─ README.md            этот файл
