@@ -1,0 +1,26 @@
+# Build outputs
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.res
+*.o
+
+# Local settings and service files
+config.ini
+commands.ini
+HANDOFF.md
+AGENT_SYNC_LOG.md
+
+# Visual Studio / IDE
+.vs/
+x64/
+Debug/
+Release/
+*.user
+*.suo
+
+# Logs
+*.log
