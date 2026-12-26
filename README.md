@@ -8,8 +8,11 @@
 
 ## English
 
-Two small portable utilities for Windows 10/11, written in pure C++17 + Win32/GDI
-(static CRT, no Qt/.NET/Electron, no installer, no third-party DLLs):
+Two small **portable Windows 10/11 utilities**, written in pure C++17 + Win32/GDI
+with zero dependencies (static CRT, no Qt/.NET/Electron, no installer, no
+third-party DLLs): **Ivan Susanin (IS)** — a quick launcher for 35 built-in
+Windows system and admin tools, and **Ivan Susanin (ISHz)** — a Windows monitor
+refresh rate switcher with hotkeys (`Ctrl+Alt+Shift+R` / `Ctrl+Alt+Shift+Q`).
 
 | Utility | What it does |
 |---|---|
@@ -68,8 +71,11 @@ improved by DeepSeek 1214.
 
 ## Русский
 
-Две небольшие портативные утилиты для Windows 10/11 на чистом C++17 + Win32/GDI
-(статическая CRT, без Qt/.NET/Electron, без установщика и сторонних DLL).
+Две небольшие **портативные утилиты для Windows 10/11** на чистом C++17 + Win32/GDI
+без зависимостей (статическая CRT, без Qt/.NET/Electron, без установщика и
+сторонних DLL): **Ivan Susanin (IS)** — быстрый запуск 35 системных и
+административных средств Windows, и **Ivan Susanin (ISHz)** — переключение
+герцовки монитора Windows горячими клавишами.
 
 ### Утилиты
 
